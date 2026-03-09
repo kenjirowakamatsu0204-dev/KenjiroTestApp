@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5D6BA1632F5ECC0C00544AB7 /* Pendo in Frameworks */ = {isa = PBXBuildFile; productRef = 5D6BA1622F5ECC0C00544AB7 /* Pendo */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5D6BA1532F5EC0D700544AB7 /* KenjiroTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KenjiroTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5D6BA1672F5ED47D00544AB7 /* Exceptions for "KenjiroTestApp" folder in "KenjiroTestApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5D6BA1522F5EC0D700544AB7 /* KenjiroTestApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5D6BA1552F5EC0D700544AB7 /* KenjiroTestApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5D6BA1672F5ED47D00544AB7 /* Exceptions for "KenjiroTestApp" folder in "KenjiroTestApp" target */,
+			);
 			path = KenjiroTestApp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5D6BA1632F5ECC0C00544AB7 /* Pendo in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +83,7 @@
 			);
 			name = KenjiroTestApp;
 			packageProductDependencies = (
+				5D6BA1622F5ECC0C00544AB7 /* Pendo */,
 			);
 			productName = KenjiroTestApp;
 			productReference = 5D6BA1532F5EC0D700544AB7 /* KenjiroTestApp.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = 5D6BA14A2F5EC0D700544AB7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5D6BA1612F5ECC0C00544AB7 /* XCRemoteSwiftPackageReference "pendo-mobile-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5D6BA1542F5EC0D700544AB7 /* Products */;
 			projectDirPath = "";
@@ -256,6 +278,7 @@
 				DEVELOPMENT_TEAM = G46Z378HTZ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KenjiroTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +311,7 @@
 				DEVELOPMENT_TEAM = G46Z378HTZ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KenjiroTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -332,6 +356,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5D6BA1612F5ECC0C00544AB7 /* XCRemoteSwiftPackageReference "pendo-mobile-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pendo-io/pendo-mobile-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.11.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5D6BA1622F5ECC0C00544AB7 /* Pendo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5D6BA1612F5ECC0C00544AB7 /* XCRemoteSwiftPackageReference "pendo-mobile-sdk" */;
+			productName = Pendo;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5D6BA14B2F5EC0D700544AB7 /* Project object */;
 }

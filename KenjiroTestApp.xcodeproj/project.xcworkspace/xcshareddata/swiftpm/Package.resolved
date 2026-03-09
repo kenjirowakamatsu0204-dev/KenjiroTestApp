@@ -1,0 +1,15 @@
+{
+  "originHash" : "7d93f5825c1873c56cf302895c462214f670469d315a4e7033f39e71e078bd80",
+  "pins" : [
+    {
+      "identity" : "pendo-mobile-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pendo-io/pendo-mobile-sdk",
+      "state" : {
+        "revision" : "745fb268bb3a8fa3016ee7565092a5c2ca3be922",
+        "version" : "3.11.3"
+      }
+    }
+  ],
+  "version" : 3
+}
